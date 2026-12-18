@@ -1,0 +1,12 @@
+:root{--ink:#1d1b1a;--soft:#5a6470;--accent:#bf5470;--paper:#f3ecde;--line:#c9d6e3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Chalkboard SE","Comic Sans MS",ui-rounded,system-ui,sans-serif;
+background-image:repeating-linear-gradient(transparent 0 31px,var(--line) 31px 32px)}
+main{max-width:720px;margin:0 auto;padding:40px 24px 60px 56px;border-left:2px solid #e7a3ae}
+h1{font-size:40px;line-height:1.1;margin:0 0 4px}
+h2{font-size:24px;margin:32px 0 8px;color:var(--accent)}
+nav{margin:8px 0 24px}
+nav a{margin-right:16px}
+a{color:var(--accent)}
+.muted{color:var(--soft);font-size:15px}
+hr{border:0;border-top:2px dashed var(--line);margin:40px 0}
